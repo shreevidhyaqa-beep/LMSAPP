@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 2 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-HybridFramework_Suite" class="navigator-link">
+              <span class="suite-name border-failed">HybridFramework-Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-HybridFramework_Suite" class="navigator-link ">
+                    <span>C:\JavaSeleniumAutomation\SauceDemoAutomation\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-HybridFramework_Suite" class="navigator-link ">
+                    <span class="test-stats">2 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-HybridFramework_Suite" class="navigator-link ">
+                    <span>2 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-HybridFramework_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-HybridFramework_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-HybridFramework_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-HybridFramework_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">11 methods, 2 failed,   9 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-HybridFramework_Suite" class="hide-methods failed suite-HybridFramework_Suite"> (hide)</a> <!-- hide-methods failed suite-HybridFramework_Suite -->
+                      <a href="#" panel-name="suite-HybridFramework_Suite" class="show-methods failed suite-HybridFramework_Suite"> (show)</a> <!-- show-methods failed suite-HybridFramework_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-HybridFramework_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFramework_Suite" title="tests.LoginTest" class="method navigator-link" hash-for-method="tc_LT_007_dataDriverInvalidLogin(, secret_sauce, UserName is required)">tc_LT_007_dataDriverInvalidLogin(, secret_sauce, UserName is required)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFramework_Suite" title="tests.LoginTest" class="method navigator-link" hash-for-method="tc_LT_007_dataDriverInvalidLogin(wrong_user, wrong_user, UserName and Password Donot Match)">tc_LT_007_dataDriverInvalidLogin(wrong_user, wrong_user, UserName and Password Donot Match)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-HybridFramework_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-HybridFramework_Suite" class="hide-methods passed suite-HybridFramework_Suite"> (hide)</a> <!-- hide-methods passed suite-HybridFramework_Suite -->
+                      <a href="#" panel-name="suite-HybridFramework_Suite" class="show-methods passed suite-HybridFramework_Suite"> (show)</a> <!-- show-methods passed suite-HybridFramework_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-HybridFramework_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFramework_Suite" title="tests.AddToCartTest" class="method navigator-link" hash-for-method="tc_ATC_001_addSingleItem">tc_ATC_001_addSingleItem</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFramework_Suite" title="tests.AddToCartTest" class="method navigator-link" hash-for-method="tc_ATC_003_removeItem">tc_ATC_003_removeItem</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFramework_Suite" title="tests.LoginTest" class="method navigator-link" hash-for-method="tc_LT_001_validLogin">tc_LT_001_validLogin</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFramework_Suite" title="tests.LoginTest" class="method navigator-link" hash-for-method="tc_LT_002_lockedOutUser">tc_LT_002_lockedOutUser</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFramework_Suite" title="tests.LoginTest" class="method navigator-link" hash-for-method="tc_LT_006_dataDriverValidLogin(standard_user, secret_sauce)">tc_LT_006_dataDriverValidLogin(standard_user, secret_sauce)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFramework_Suite" title="tests.LoginTest" class="method navigator-link" hash-for-method="tc_LT_006_dataDriverValidLogin(performance_glitch_user, secret_sauce)">tc_LT_006_dataDriverValidLogin(performance_glitch_user, secret_sauce)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFramework_Suite" title="tests.LoginTest" class="method navigator-link" hash-for-method="tc_LT_006_dataDriverValidLogin(problem_user, secret_sauce)">tc_LT_006_dataDriverValidLogin(problem_user, secret_sauce)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFramework_Suite" title="tests.LoginTest" class="method navigator-link" hash-for-method="tc_LT_007_dataDriverInvalidLogin(standard_user, , Password is required)">tc_LT_007_dataDriverInvalidLogin(standard_user, , Password is required)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-HybridFramework_Suite" title="tests.LoginTest" class="method navigator-link" hash-for-method="tc_LT_007_dataDriverInvalidLogin(locked_out_user, secret_sauce, Sorry, this user has been locked out.)">tc_LT_007_dataDriverInvalidLogin(locked_out_user, secret_sauce, Sorry, this user has been locked out.)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-HybridFramework_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-HybridFramework_Suite" class="panel HybridFramework_Suite">
+          <div class="suite-HybridFramework_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.LoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc_LT_007_dataDriverInvalidLogin(, secret_sauce, UserName is required)">
+                  </a> <!-- tc_LT_007_dataDriverInvalidLogin(, secret_sauce, UserName is required) -->
+                  <span class="method-name">tc_LT_007_dataDriverInvalidLogin</span>
+                  <span class="parameters">(,secret_sauce,UserName is required)</span>
+                  <div class="stack-trace">java.lang.AssertionError: Expected error: &apos;UserName is required&apos; | Actual: Epic sadface: Username is required expected [true] but found [false]
+	at tests.LoginTest.tc_LT_007_dataDriverInvalidLogin(LoginTest.java:60)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Data-driven: invalid login scenarios from Excel)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc_LT_007_dataDriverInvalidLogin(wrong_user, wrong_user, UserName and Password Donot Match)">
+                  </a> <!-- tc_LT_007_dataDriverInvalidLogin(wrong_user, wrong_user, UserName and Password Donot Match) -->
+                  <span class="method-name">tc_LT_007_dataDriverInvalidLogin</span>
+                  <span class="parameters">(wrong_user,wrong_user,UserName and Password Donot Match)</span>
+                  <div class="stack-trace">java.lang.AssertionError: Expected error: &apos;UserName and Password Donot Match&apos; | Actual: Epic sadface: Username and password do not match any user in this service expected [true] but found [false]
+	at tests.LoginTest.tc_LT_007_dataDriverInvalidLogin(LoginTest.java:60)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                  <em>
+(Data-driven: invalid login scenarios from Excel)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-HybridFramework_Suite-class-failed -->
+          <div class="suite-HybridFramework_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.AddToCartTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc_ATC_001_addSingleItem">
+                  </a> <!-- tc_ATC_001_addSingleItem -->
+                  <span class="method-name">tc_ATC_001_addSingleItem</span>
+                  <em>
+(Adding one product should show cart badge as 1)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc_ATC_003_removeItem">
+                  </a> <!-- tc_ATC_003_removeItem -->
+                  <span class="method-name">tc_ATC_003_removeItem</span>
+                  <em>
+(Removing the only item should hide the cart badge)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-HybridFramework_Suite-class-passed -->
+          <div class="suite-HybridFramework_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.LoginTest</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc_LT_001_validLogin">
+                  </a> <!-- tc_LT_001_validLogin -->
+                  <span class="method-name">tc_LT_001_validLogin</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc_LT_002_lockedOutUser">
+                  </a> <!-- tc_LT_002_lockedOutUser -->
+                  <span class="method-name">tc_LT_002_lockedOutUser</span>
+                  <em>
+(Locked out user should see a lock-out error message)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc_LT_006_dataDriverValidLogin(standard_user, secret_sauce)">
+                  </a> <!-- tc_LT_006_dataDriverValidLogin(standard_user, secret_sauce) -->
+                  <span class="method-name">tc_LT_006_dataDriverValidLogin</span>
+                  <span class="parameters">(standard_user,secret_sauce)</span>
+                  <em>
+(Data-driven: valid login for multiple user types from Excel)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc_LT_006_dataDriverValidLogin(performance_glitch_user, secret_sauce)">
+                  </a> <!-- tc_LT_006_dataDriverValidLogin(performance_glitch_user, secret_sauce) -->
+                  <span class="method-name">tc_LT_006_dataDriverValidLogin</span>
+                  <span class="parameters">(performance_glitch_user,secret_sauce)</span>
+                  <em>
+(Data-driven: valid login for multiple user types from Excel)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc_LT_006_dataDriverValidLogin(problem_user, secret_sauce)">
+                  </a> <!-- tc_LT_006_dataDriverValidLogin(problem_user, secret_sauce) -->
+                  <span class="method-name">tc_LT_006_dataDriverValidLogin</span>
+                  <span class="parameters">(problem_user,secret_sauce)</span>
+                  <em>
+(Data-driven: valid login for multiple user types from Excel)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc_LT_007_dataDriverInvalidLogin(standard_user, , Password is required)">
+                  </a> <!-- tc_LT_007_dataDriverInvalidLogin(standard_user, , Password is required) -->
+                  <span class="method-name">tc_LT_007_dataDriverInvalidLogin</span>
+                  <span class="parameters">(standard_user,,Password is required)</span>
+                  <em>
+(Data-driven: invalid login scenarios from Excel)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc_LT_007_dataDriverInvalidLogin(locked_out_user, secret_sauce, Sorry, this user has been locked out.)">
+                  </a> <!-- tc_LT_007_dataDriverInvalidLogin(locked_out_user, secret_sauce, Sorry, this user has been locked out.) -->
+                  <span class="method-name">tc_LT_007_dataDriverInvalidLogin</span>
+                  <span class="parameters">(locked_out_user,secret_sauce,Sorry, this user has been locked out.)</span>
+                  <em>
+(Data-driven: invalid login scenarios from Excel)                  </em>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-HybridFramework_Suite-class-passed -->
+        </div> <!-- panel HybridFramework_Suite -->
+        <div panel-name="test-xml-HybridFramework_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">C:\JavaSeleniumAutomation\SauceDemoAutomation\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;HybridFramework-Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;listners.TestListner&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Login-Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.LoginTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Login-Tests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Cart-Tests&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.AddToCartTest&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Cart-Tests --&gt;
+&lt;/suite&gt; &lt;!-- HybridFramework-Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-HybridFramework_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for HybridFramework-Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Login-Tests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Cart-Tests (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-HybridFramework_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for HybridFramework-Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">regression</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">tc_ATC_001_addSingleItem</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">tc_ATC_003_removeItem</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">tc_LT_002_lockedOutUser</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">tc_LT_006_dataDriverValidLogin</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">tc_LT_007_dataDriverInvalidLogin</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+            <div class="test-group">
+              <span class="test-group-name">smoke</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">tc_ATC_001_addSingleItem</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">tc_LT_006_dataDriverValidLogin</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-HybridFramework_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for HybridFramework-Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_HybridFramework_Suite');
+function tableData_HybridFramework_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(11);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'tc_ATC_003_removeItem')
+data.setCell(0, 2, 'tests.AddToCartTest')
+data.setCell(0, 3, 10142);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'tc_LT_006_dataDriverValidLogin')
+data.setCell(1, 2, 'tests.LoginTest')
+data.setCell(1, 3, 5462);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'tc_LT_001_validLogin')
+data.setCell(2, 2, 'tests.LoginTest')
+data.setCell(2, 3, 479);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'tc_LT_002_lockedOutUser')
+data.setCell(3, 2, 'tests.LoginTest')
+data.setCell(3, 3, 469);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'tc_LT_006_dataDriverValidLogin')
+data.setCell(4, 2, 'tests.LoginTest')
+data.setCell(4, 3, 468);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'tc_LT_007_dataDriverInvalidLogin')
+data.setCell(5, 2, 'tests.LoginTest')
+data.setCell(5, 3, 421);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'tc_LT_007_dataDriverInvalidLogin')
+data.setCell(6, 2, 'tests.LoginTest')
+data.setCell(6, 3, 417);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'tc_LT_006_dataDriverValidLogin')
+data.setCell(7, 2, 'tests.LoginTest')
+data.setCell(7, 3, 416);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'tc_LT_007_dataDriverInvalidLogin')
+data.setCell(8, 2, 'tests.LoginTest')
+data.setCell(8, 3, 390);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'tc_LT_007_dataDriverInvalidLogin')
+data.setCell(9, 2, 'tests.LoginTest')
+data.setCell(9, 3, 370);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'tc_ATC_001_addSingleItem')
+data.setCell(10, 2, 'tests.AddToCartTest')
+data.setCell(10, 3, 89);
+window.suiteTableData['HybridFramework_Suite']= { tableData: data, tableDiv: 'times-div-HybridFramework_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 19 seconds</span>
+              <div id="times-div-HybridFramework_Suite">
+              </div> <!-- times-div-HybridFramework_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-HybridFramework_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for HybridFramework-Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-HybridFramework_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-HybridFramework_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.AddToCartTest</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">suiteSetUp</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.LoginTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">133 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc_LT_001_validLogin</span>
+                <span class="method-start">8741 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">9228 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">9369 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc_LT_002_lockedOutUser</span>
+                <span class="method-start">10867 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">11336 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">11956 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc_LT_006_dataDriverValidLogin(standard_user, secret_sauce)</span>
+                <span class="method-start">16402 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">16872 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">17003 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc_LT_006_dataDriverValidLogin(problem_user, secret_sauce)</span>
+                <span class="method-start">18519 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">18937 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">19063 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc_LT_006_dataDriverValidLogin(performance_glitch_user, secret_sauce)</span>
+                <span class="method-start">20532 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">25994 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">26309 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc_LT_007_dataDriverInvalidLogin(, secret_sauce, UserName is required)</span>
+                <span class="method-start">28032 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">28530 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">28661 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc_LT_007_dataDriverInvalidLogin(standard_user, , Password is required)</span>
+                <span class="method-start">30110 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">30500 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">30651 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">tc_LT_007_dataDriverInvalidLogin(wrong_user, wrong_user, UserName and Password Donot Match)</span>
+                <span class="method-start">32078 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">32586 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">32736 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc_LT_007_dataDriverInvalidLogin(locked_out_user, secret_sauce, Sorry, this user has been locked out.)</span>
+                <span class="method-start">34213 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">34630 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.AddToCartTest</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">34975 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">loginFirst</span>
+                <span class="method-start">36408 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc_ATC_001_addSingleItem</span>
+                <span class="method-start">36783 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">36874 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp</span>
+                <span class="method-start">37020 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="configuration-method before">
+                <span class="method-name">loginFirst</span>
+                <span class="method-start">38466 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">tc_ATC_003_removeItem</span>
+                <span class="method-start">38837 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">48981 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-suite after">
+                <span class="method-name">suiteTearDown</span>
+                <span class="method-start">49177 ms</span>
+              </div> <!-- configuration-suite after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>

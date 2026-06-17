@@ -1,0 +1,186 @@
+2026-06-11 15:53:24 [main] INFO  BaseTest                       - ========== SUITE SETUP: Initialising ExtentReports ==========
+2026-06-11 15:53:24 [main] INFO  ExtentManager                  - ExtentReports created. Report path: C:\JavaSeleniumAutomation\SauceDemoAutomation/reports/ExtentReport.html
+2026-06-11 15:53:24 [main] INFO  TestListner                    - ======================================================
+2026-06-11 15:53:24 [main] INFO  TestListner                    - SUITE STARTED: Login-Tests
+2026-06-11 15:53:24 [main] INFO  TestListner                    - ======================================================
+2026-06-11 15:53:24 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 15:53:27 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_LT_001_validLogin ----------
+2026-06-11 15:53:27 [main] WARN  TestListner                    - SKIP ➔  tc_LT_001_validLogin
+2026-06-11 15:53:27 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 15:53:29 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 15:53:30 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_LT_002_lockedOutUser ----------
+2026-06-11 15:53:30 [main] WARN  TestListner                    - SKIP ➔  tc_LT_002_lockedOutUser
+2026-06-11 15:53:30 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 15:53:34 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 15:53:35 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_LT_006_dataDriverValidLogin ----------
+2026-06-11 15:53:35 [main] WARN  TestListner                    - SKIP ➔  tc_LT_006_dataDriverValidLogin
+2026-06-11 15:53:35 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 15:53:38 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 15:53:39 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_LT_006_dataDriverValidLogin ----------
+2026-06-11 15:53:39 [main] WARN  TestListner                    - SKIP ➔  tc_LT_006_dataDriverValidLogin
+2026-06-11 15:53:39 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 15:53:40 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 15:53:41 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_LT_006_dataDriverValidLogin ----------
+2026-06-11 15:53:41 [main] WARN  TestListner                    - SKIP ➔  tc_LT_006_dataDriverValidLogin
+2026-06-11 15:53:41 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 15:53:43 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 15:53:44 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_LT_007_dataDriverInvalidLogin ----------
+2026-06-11 15:53:44 [main] WARN  TestListner                    - SKIP ➔  tc_LT_007_dataDriverInvalidLogin
+2026-06-11 15:53:44 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 15:53:47 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 15:53:49 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_LT_007_dataDriverInvalidLogin ----------
+2026-06-11 15:53:49 [main] WARN  TestListner                    - SKIP ➔  tc_LT_007_dataDriverInvalidLogin
+2026-06-11 15:53:49 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 15:53:50 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 15:53:51 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_LT_007_dataDriverInvalidLogin ----------
+2026-06-11 15:53:52 [main] WARN  TestListner                    - SKIP ➔  tc_LT_007_dataDriverInvalidLogin
+2026-06-11 15:53:52 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 15:53:53 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 15:53:54 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_LT_007_dataDriverInvalidLogin ----------
+2026-06-11 15:53:54 [main] WARN  TestListner                    - SKIP ➔  tc_LT_007_dataDriverInvalidLogin
+2026-06-11 15:53:54 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 15:53:55 [main] INFO  TestListner                    - ======================================================
+2026-06-11 15:53:55 [main] INFO  TestListner                    - SUITE FINISHED: Login-Tests | Pass=0 Fail=0 Skip=9
+2026-06-11 15:53:55 [main] INFO  TestListner                    - ======================================================
+2026-06-11 15:53:56 [main] INFO  ExtentManager                  - ExtentReports flushed. Open: C:\JavaSeleniumAutomation\SauceDemoAutomation/reports/ExtentReport.html
+2026-06-11 15:53:56 [main] INFO  TestListner                    - ======================================================
+2026-06-11 15:53:56 [main] INFO  TestListner                    - SUITE STARTED: Cart-Tests
+2026-06-11 15:53:56 [main] INFO  TestListner                    - ======================================================
+2026-06-11 15:53:56 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 15:53:57 [main] INFO  LoginPage                      - Logging in as: standard_user
+2026-06-11 15:53:57 [main] INFO  LoginPage                      - Entering username: standard_user
+2026-06-11 15:54:28 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_ATC_001_addSingleItem ----------
+2026-06-11 15:54:28 [main] WARN  TestListner                    - SKIP ➔  tc_ATC_001_addSingleItem
+2026-06-11 15:54:28 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 15:54:29 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 15:54:30 [main] INFO  LoginPage                      - Logging in as: standard_user
+2026-06-11 15:54:30 [main] INFO  LoginPage                      - Entering username: standard_user
+2026-06-11 15:54:37 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_ATC_003_removeItem ----------
+2026-06-11 15:54:37 [main] WARN  TestListner                    - SKIP ➔  tc_ATC_003_removeItem
+2026-06-11 15:54:37 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 15:54:37 [main] INFO  TestListner                    - ======================================================
+2026-06-11 15:54:37 [main] INFO  TestListner                    - SUITE FINISHED: Cart-Tests | Pass=0 Fail=0 Skip=2
+2026-06-11 15:54:37 [main] INFO  TestListner                    - ======================================================
+2026-06-11 15:54:37 [main] INFO  ExtentManager                  - ExtentReports flushed. Open: C:\JavaSeleniumAutomation\SauceDemoAutomation/reports/ExtentReport.html
+2026-06-11 15:54:37 [main] INFO  BaseTest                       - ========== SUITE TEARDOWN: Flushing ExtentReports ==========
+2026-06-11 15:54:38 [main] INFO  ExtentManager                  - ExtentReports flushed. Open: C:\JavaSeleniumAutomation\SauceDemoAutomation/reports/ExtentReport.html
+2026-06-11 16:07:27 [main] INFO  BaseTest                       - ========== SUITE SETUP: Initialising ExtentReports ==========
+2026-06-11 16:07:27 [main] INFO  ExtentManager                  - ExtentReports created. Report path: C:\JavaSeleniumAutomation\SauceDemoAutomation/reports/extent-reports/ExtentReport.html
+2026-06-11 16:07:27 [main] INFO  TestListner                    - ======================================================
+2026-06-11 16:07:27 [main] INFO  TestListner                    - SUITE STARTED: Login-Tests
+2026-06-11 16:07:27 [main] INFO  TestListner                    - ======================================================
+2026-06-11 16:07:27 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 16:07:36 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_LT_001_validLogin ----------
+2026-06-11 16:07:36 [main] INFO  LoginPage                      - Logging in as: standard_user
+2026-06-11 16:07:36 [main] INFO  LoginPage                      - Entering username: standard_user
+2026-06-11 16:07:36 [main] INFO  LoginPage                      - Entering password
+2026-06-11 16:07:36 [main] INFO  LoginPage                      - Clicking login button
+2026-06-11 16:07:36 [main] INFO  TestListner                    - PASS ✓  tc_LT_001_validLogin
+2026-06-11 16:07:36 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 16:07:36 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 16:07:38 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_LT_002_lockedOutUser ----------
+2026-06-11 16:07:38 [main] INFO  LoginPage                      - Logging in as: locked_out_user
+2026-06-11 16:07:38 [main] INFO  LoginPage                      - Entering username: locked_out_user
+2026-06-11 16:07:38 [main] INFO  LoginPage                      - Entering password
+2026-06-11 16:07:38 [main] INFO  LoginPage                      - Clicking login button
+2026-06-11 16:07:38 [main] INFO  LoginPage                      - Error message: Epic sadface: Sorry, this user has been locked out.
+2026-06-11 16:07:38 [main] INFO  LoginPage                      - Error message: Epic sadface: Sorry, this user has been locked out.
+2026-06-11 16:07:38 [main] INFO  TestListner                    - PASS ✓  tc_LT_002_lockedOutUser
+2026-06-11 16:07:38 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 16:07:39 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 16:07:43 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_LT_006_dataDriverValidLogin ----------
+2026-06-11 16:07:43 [main] INFO  LoginPage                      - Logging in as: standard_user
+2026-06-11 16:07:43 [main] INFO  LoginPage                      - Entering username: standard_user
+2026-06-11 16:07:43 [main] INFO  LoginPage                      - Entering password
+2026-06-11 16:07:44 [main] INFO  LoginPage                      - Clicking login button
+2026-06-11 16:07:44 [main] INFO  TestListner                    - PASS ✓  tc_LT_006_dataDriverValidLogin
+2026-06-11 16:07:44 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 16:07:44 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 16:07:45 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_LT_006_dataDriverValidLogin ----------
+2026-06-11 16:07:45 [main] INFO  LoginPage                      - Logging in as: problem_user
+2026-06-11 16:07:45 [main] INFO  LoginPage                      - Entering username: problem_user
+2026-06-11 16:07:45 [main] INFO  LoginPage                      - Entering password
+2026-06-11 16:07:46 [main] INFO  LoginPage                      - Clicking login button
+2026-06-11 16:07:46 [main] INFO  TestListner                    - PASS ✓  tc_LT_006_dataDriverValidLogin
+2026-06-11 16:07:46 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 16:07:46 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 16:07:47 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_LT_006_dataDriverValidLogin ----------
+2026-06-11 16:07:47 [main] INFO  LoginPage                      - Logging in as: performance_glitch_user
+2026-06-11 16:07:47 [main] INFO  LoginPage                      - Entering username: performance_glitch_user
+2026-06-11 16:07:47 [main] INFO  LoginPage                      - Entering password
+2026-06-11 16:07:48 [main] INFO  LoginPage                      - Clicking login button
+2026-06-11 16:07:53 [main] INFO  TestListner                    - PASS ✓  tc_LT_006_dataDriverValidLogin
+2026-06-11 16:07:53 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 16:07:53 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 16:07:55 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_LT_007_dataDriverInvalidLogin ----------
+2026-06-11 16:07:55 [main] INFO  LoginPage                      - Logging in as: 
+2026-06-11 16:07:55 [main] INFO  LoginPage                      - Entering username: 
+2026-06-11 16:07:55 [main] INFO  LoginPage                      - Entering password
+2026-06-11 16:07:55 [main] INFO  LoginPage                      - Clicking login button
+2026-06-11 16:07:55 [main] INFO  LoginPage                      - Error message: Epic sadface: Username is required
+2026-06-11 16:07:55 [main] INFO  LoginPage                      - Error message: Epic sadface: Username is required
+2026-06-11 16:07:55 [main] ERROR TestListner                    - FAIL ✗  tc_LT_007_dataDriverInvalidLogin | Expected error: 'UserName is required' | Actual: Epic sadface: Username is required expected [true] but found [false]
+2026-06-11 16:07:55 [main] INFO  ScreenshotUtils                - Screenshot saved: C:\JavaSeleniumAutomation\SauceDemoAutomation\reports\screenshots\tc_LT_007_dataDriverInvalidLogin_20260611_160755.png
+2026-06-11 16:07:55 [main] INFO  TestListner                    - Screenshot attached to report: C:\JavaSeleniumAutomation\SauceDemoAutomation\reports\screenshots\tc_LT_007_dataDriverInvalidLogin_20260611_160755.png
+2026-06-11 16:07:55 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 16:07:55 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 16:07:57 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_LT_007_dataDriverInvalidLogin ----------
+2026-06-11 16:07:57 [main] INFO  LoginPage                      - Logging in as: standard_user
+2026-06-11 16:07:57 [main] INFO  LoginPage                      - Entering username: standard_user
+2026-06-11 16:07:57 [main] INFO  LoginPage                      - Entering password
+2026-06-11 16:07:57 [main] INFO  LoginPage                      - Clicking login button
+2026-06-11 16:07:57 [main] INFO  LoginPage                      - Error message: Epic sadface: Password is required
+2026-06-11 16:07:57 [main] INFO  LoginPage                      - Error message: Epic sadface: Password is required
+2026-06-11 16:07:57 [main] INFO  TestListner                    - PASS ✓  tc_LT_007_dataDriverInvalidLogin
+2026-06-11 16:07:57 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 16:07:57 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 16:07:59 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_LT_007_dataDriverInvalidLogin ----------
+2026-06-11 16:07:59 [main] INFO  LoginPage                      - Logging in as: wrong_user
+2026-06-11 16:07:59 [main] INFO  LoginPage                      - Entering username: wrong_user
+2026-06-11 16:07:59 [main] INFO  LoginPage                      - Entering password
+2026-06-11 16:07:59 [main] INFO  LoginPage                      - Clicking login button
+2026-06-11 16:07:59 [main] INFO  LoginPage                      - Error message: Epic sadface: Username and password do not match any user in this service
+2026-06-11 16:07:59 [main] INFO  LoginPage                      - Error message: Epic sadface: Username and password do not match any user in this service
+2026-06-11 16:07:59 [main] ERROR TestListner                    - FAIL ✗  tc_LT_007_dataDriverInvalidLogin | Expected error: 'UserName and Password Donot Match' | Actual: Epic sadface: Username and password do not match any user in this service expected [true] but found [false]
+2026-06-11 16:07:59 [main] INFO  ScreenshotUtils                - Screenshot saved: C:\JavaSeleniumAutomation\SauceDemoAutomation\reports\screenshots\tc_LT_007_dataDriverInvalidLogin_20260611_160759.png
+2026-06-11 16:07:59 [main] INFO  TestListner                    - Screenshot attached to report: C:\JavaSeleniumAutomation\SauceDemoAutomation\reports\screenshots\tc_LT_007_dataDriverInvalidLogin_20260611_160759.png
+2026-06-11 16:07:59 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 16:08:00 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 16:08:01 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_LT_007_dataDriverInvalidLogin ----------
+2026-06-11 16:08:01 [main] INFO  LoginPage                      - Logging in as: locked_out_user
+2026-06-11 16:08:01 [main] INFO  LoginPage                      - Entering username: locked_out_user
+2026-06-11 16:08:01 [main] INFO  LoginPage                      - Entering password
+2026-06-11 16:08:01 [main] INFO  LoginPage                      - Clicking login button
+2026-06-11 16:08:01 [main] INFO  LoginPage                      - Error message: Epic sadface: Sorry, this user has been locked out.
+2026-06-11 16:08:01 [main] INFO  LoginPage                      - Error message: Epic sadface: Sorry, this user has been locked out.
+2026-06-11 16:08:01 [main] INFO  TestListner                    - PASS ✓  tc_LT_007_dataDriverInvalidLogin
+2026-06-11 16:08:01 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 16:08:02 [main] INFO  TestListner                    - ======================================================
+2026-06-11 16:08:02 [main] INFO  TestListner                    - SUITE FINISHED: Login-Tests | Pass=7 Fail=2 Skip=0
+2026-06-11 16:08:02 [main] INFO  TestListner                    - ======================================================
+2026-06-11 16:08:02 [main] INFO  ExtentManager                  - ExtentReports flushed. Open: C:\JavaSeleniumAutomation\SauceDemoAutomation/reports/extent-reports/ExtentReport.html
+2026-06-11 16:08:02 [main] INFO  TestListner                    - ======================================================
+2026-06-11 16:08:02 [main] INFO  TestListner                    - SUITE STARTED: Cart-Tests
+2026-06-11 16:08:02 [main] INFO  TestListner                    - ======================================================
+2026-06-11 16:08:02 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 16:08:03 [main] INFO  LoginPage                      - Logging in as: standard_user
+2026-06-11 16:08:03 [main] INFO  LoginPage                      - Entering username: standard_user
+2026-06-11 16:08:03 [main] INFO  LoginPage                      - Entering password
+2026-06-11 16:08:03 [main] INFO  LoginPage                      - Clicking login button
+2026-06-11 16:08:04 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_ATC_001_addSingleItem ----------
+2026-06-11 16:08:04 [main] INFO  TestListner                    - PASS ✓  tc_ATC_001_addSingleItem
+2026-06-11 16:08:04 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 16:08:04 [main] INFO  BaseTest                       - >>> Setting up | browser=chrome | url=https://www.saucedemo.com/
+2026-06-11 16:08:05 [main] INFO  LoginPage                      - Logging in as: standard_user
+2026-06-11 16:08:05 [main] INFO  LoginPage                      - Entering username: standard_user
+2026-06-11 16:08:05 [main] INFO  LoginPage                      - Entering password
+2026-06-11 16:08:06 [main] INFO  LoginPage                      - Clicking login button
+2026-06-11 16:08:06 [main] INFO  TestListner                    - ---------- TEST STARTED: tc_ATC_003_removeItem ----------
+2026-06-11 16:08:16 [main] INFO  TestListner                    - PASS ✓  tc_ATC_003_removeItem
+2026-06-11 16:08:16 [main] INFO  BaseTest                       - >>> Tearing down | closing browser
+2026-06-11 16:08:16 [main] INFO  TestListner                    - ======================================================
+2026-06-11 16:08:16 [main] INFO  TestListner                    - SUITE FINISHED: Cart-Tests | Pass=2 Fail=0 Skip=0
+2026-06-11 16:08:16 [main] INFO  TestListner                    - ======================================================
+2026-06-11 16:08:16 [main] INFO  ExtentManager                  - ExtentReports flushed. Open: C:\JavaSeleniumAutomation\SauceDemoAutomation/reports/extent-reports/ExtentReport.html
+2026-06-11 16:08:16 [main] INFO  BaseTest                       - ========== SUITE TEARDOWN: Flushing ExtentReports ==========
+2026-06-11 16:08:16 [main] INFO  ExtentManager                  - ExtentReports flushed. Open: C:\JavaSeleniumAutomation\SauceDemoAutomation/reports/extent-reports/ExtentReport.html
